@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-airo"
+version = "0.1.0"
+description = "The modular foundation for AIRO and its assistant, Alpha."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Project AIRO contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9.0"]
+
+[project.scripts]
+alpha = "airo.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = ["src"]
