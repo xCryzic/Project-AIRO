@@ -1,6 +1,16 @@
 """Platform-independent Bluetooth contracts and models."""
 
-from airo.bluetooth.interface import BluetoothInterface
-from airo.bluetooth.models import BluetoothDevice
+from airo.bluetooth.interface import (
+    AmbiguousBluetoothDeviceError,
+    BluetoothInterface,
+    BluetoothUnavailableError,
+)
+from airo.bluetooth.models import BluetoothDevice, BluetoothOperationResult
 
-__all__ = ["BluetoothDevice", "BluetoothInterface"]
+__all__ = [
+    "AmbiguousBluetoothDeviceError",
+    "BluetoothDevice",
+    "BluetoothInterface",
+    "BluetoothOperationResult",
+    "BluetoothUnavailableError",
+]

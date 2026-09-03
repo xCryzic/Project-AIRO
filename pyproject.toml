@@ -9,7 +9,14 @@ description = "The modular foundation for AIRO and its assistant, Alpha."
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [{ name = "Project AIRO contributors" }]
-dependencies = []
+dependencies = [
+    "winrt-Windows.Devices.Bluetooth>=3.2.1,<4; sys_platform == 'win32'",
+    "winrt-Windows.Devices.Bluetooth.GenericAttributeProfile>=3.2.1,<4; sys_platform == 'win32'",
+    "winrt-Windows.Devices.Bluetooth.Rfcomm>=3.2.1,<4; sys_platform == 'win32'",
+    "winrt-Windows.Devices.Enumeration>=3.2.1,<4; sys_platform == 'win32'",
+    "winrt-Windows.Foundation>=3.2.1,<4; sys_platform == 'win32'",
+    "winrt-Windows.Foundation.Collections>=3.2.1,<4; sys_platform == 'win32'",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0,<9.0"]
